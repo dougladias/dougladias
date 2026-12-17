@@ -28,7 +28,7 @@ const douglas = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,angular,nextjs,nodejs,mongodb,capacitor,godot,unreal,git,github,figma&theme=dark&perline=12" alt="stack" />
+<img src="https://skillicons.dev/icons?i=react,ts,angular,nextjs,nodejs,mongodb,godot,unreal,git,github,figma&theme=dark&perline=11" alt="stack" />
 
 </div>
 
@@ -55,11 +55,9 @@ flowchart LR
 | [Task System](https://github.com/dougladias/Task-System) | Gerenciador de tarefas | TypeScript |
 | [Quadro de Horários](https://github.com/dougladias/Quadro-de-Horarios) | Grade de aulas exibida em TVs | HTML |
 
-### 📈 Atividade
+### 📈 Estatísticas
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dougladias&theme=react-dark&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=E6F1FF&area=true&area_color=12264A" width="100%" alt="activity" />
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=dougladias&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6F1FF" alt="stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dougladias&layout=donut-vertical&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6F1FF" alt="langs" />
