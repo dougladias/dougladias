@@ -55,13 +55,11 @@ flowchart LR
 | [Task System](https://github.com/dougladias/Task-System) | Gerenciador de tarefas | TypeScript |
 | [Quadro de Horários](https://github.com/dougladias/Quadro-de-Horarios) | Grade de aulas exibida em TVs | HTML |
 
-### 📈 Atividade
+### 📊 Linguagens
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=dougladias&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreak=E6F1FF&sideNums=E6F1FF&sideLabels=00D9FF&currStreakLabel=00D9FF&dates=7D8590&stroke=12264A" alt="streak" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dougladias&layout=compact&langs_count=8&card_width=420&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6F1FF&title=Linguagens%20mais%20usadas" alt="langs" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dougladias&layout=compact&langs_count=8&card_width=460&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6F1FF&title=Linguagens%20mais%20usadas" alt="langs" />
 
 <br><br>
 
